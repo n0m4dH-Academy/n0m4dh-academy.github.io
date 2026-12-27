@@ -1384,8 +1384,324 @@ window.ACADEMY = {
         ]
       }
     ]
+  },
+  {
+    "id": "A",
+    "title": "AI-Assisted Security Auditing",
+    "description": "Integrar la inteligencia artificial en los procesos de auditoría autorizada, con supervisión humana.",
+    "modules": [
+      {
+        "id": "A.00",
+        "title": "AI Fundamentals for Cybersecurity",
+        "description": "Comprender capacidades, límites y riesgos de la IA.",
+        "topics": [
+          {
+            "id": "A.00.01",
+            "title": "AI, Machine Learning & LLM Fundamentals",
+            "proposed": true
+          },
+          {
+            "id": "A.00.02",
+            "title": "Capabilities, Limitations & Hallucinations",
+            "proposed": true
+          },
+          {
+            "id": "A.00.03",
+            "title": "Human–AI Collaborative Auditing",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.01",
+        "title": "Prompt Engineering & Context Management",
+        "description": "Estructurar consultas, contexto y resultados reproducibles.",
+        "topics": [
+          {
+            "id": "A.01.01",
+            "title": "Prompt Structure & Task Definition",
+            "proposed": true
+          },
+          {
+            "id": "A.01.02",
+            "title": "Context, Grounding & Source Verification",
+            "proposed": true
+          },
+          {
+            "id": "A.01.03",
+            "title": "Structured Outputs & Evaluation",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.02",
+        "title": "AI Models, Tools & Platforms",
+        "description": "Seleccionar modelos e instrumentos según necesidades y restricciones.",
+        "topics": [
+          {
+            "id": "A.02.01",
+            "title": "Model Selection & Evaluation",
+            "proposed": true
+          },
+          {
+            "id": "A.02.02",
+            "title": "AI Interfaces, APIs & Tool Integration",
+            "proposed": true
+          },
+          {
+            "id": "A.02.03",
+            "title": "Cost, Privacy & Deployment Trade-offs",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.03",
+        "title": "AI-Assisted Planning, Scope & RoE",
+        "description": "Formalizar alcance y autorización con supervisión humana.",
+        "topics": [
+          {
+            "id": "A.03.01",
+            "title": "Scope & Asset Inventory Assistance",
+            "proposed": true
+          },
+          {
+            "id": "A.03.02",
+            "title": "Rules of Engagement & Approval Gates",
+            "proposed": true
+          },
+          {
+            "id": "A.03.03",
+            "title": "Audit Planning & Traceability",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.04",
+        "title": "AI-Assisted Reconnaissance & OSINT",
+        "description": "Organizar fuentes autorizadas y contrastar resultados.",
+        "topics": [
+          {
+            "id": "A.04.01",
+            "title": "Source Evaluation & OSINT Planning",
+            "proposed": true
+          },
+          {
+            "id": "A.04.02",
+            "title": "Entity Correlation & Visual Maps",
+            "proposed": true
+          },
+          {
+            "id": "A.04.03",
+            "title": "Privacy, Provenance & OSINT Validation",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.05",
+        "title": "AI-Assisted Enumeration & Attack Surface Analysis",
+        "description": "Interpretar inventarios y visualizar exposición.",
+        "topics": [
+          {
+            "id": "A.05.01",
+            "title": "Interpreting Authorized Inventory & Scan Results",
+            "proposed": true
+          },
+          {
+            "id": "A.05.02",
+            "title": "Attack Surface Mapping & Correlation",
+            "proposed": true
+          },
+          {
+            "id": "A.05.03",
+            "title": "Coverage, False Positives & Verification",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.06",
+        "title": "AI-Assisted Vulnerability Analysis",
+        "description": "Contrastar hallazgos, fuentes y evidencias.",
+        "topics": [
+          {
+            "id": "A.06.01",
+            "title": "Vulnerability Data & Source Verification",
+            "proposed": true
+          },
+          {
+            "id": "A.06.02",
+            "title": "Finding Triage & Prioritization",
+            "proposed": true
+          },
+          {
+            "id": "A.06.03",
+            "title": "False Positives & Evidence Validation",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.07",
+        "title": "AI-Assisted Pentesting",
+        "description": "Asistir pruebas autorizadas, con límites y validación humana.",
+        "topics": [
+          {
+            "id": "A.07.01",
+            "title": "Test Planning within Authorized Scope",
+            "proposed": true
+          },
+          {
+            "id": "A.07.02",
+            "title": "Lab-based Validation & Safe Evidence Collection",
+            "proposed": true
+          },
+          {
+            "id": "A.07.03",
+            "title": "Human Review & Stop Conditions",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.08",
+        "title": "AI-Assisted Threat Modeling & Risk Assessment",
+        "description": "Modelar sistemas, fronteras y riesgos verificables.",
+        "topics": [
+          {
+            "id": "A.08.01",
+            "title": "Architecture, DFDs & Trust Boundaries",
+            "proposed": true
+          },
+          {
+            "id": "A.08.02",
+            "title": "Threat Modeling Assistance & Coverage",
+            "proposed": true
+          },
+          {
+            "id": "A.08.03",
+            "title": "Risk Analysis & Residual Risk Review",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.09",
+        "title": "AI-Assisted Reporting & Remediation",
+        "description": "Construir informes verificables y propuestas de remediación.",
+        "topics": [
+          {
+            "id": "A.09.01",
+            "title": "Findings, Evidence & Report Structure",
+            "proposed": true
+          },
+          {
+            "id": "A.09.02",
+            "title": "Remediation Recommendations & Review",
+            "proposed": true
+          },
+          {
+            "id": "A.09.03",
+            "title": "Retest, Executive Summary & Communication",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.10",
+        "title": "AI-Assisted Scripting & Automation",
+        "description": "Diseñar y revisar automatizaciones con pruebas y restricciones.",
+        "topics": [
+          {
+            "id": "A.10.01",
+            "title": "Script Design & Code Review",
+            "proposed": true
+          },
+          {
+            "id": "A.10.02",
+            "title": "Testing, Input Validation & Error Handling",
+            "proposed": true
+          },
+          {
+            "id": "A.10.03",
+            "title": "Controlled Automation & Reproducibility",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.11",
+        "title": "AI Agents, MCP & Agentic Workflows",
+        "description": "Diseñar agentes y conexiones con permisos mínimos.",
+        "topics": [
+          {
+            "id": "A.11.01",
+            "title": "Agent Architecture & MCP Fundamentals",
+            "proposed": true
+          },
+          {
+            "id": "A.11.02",
+            "title": "Tool Permissions, Approval & Sandboxing",
+            "proposed": true
+          },
+          {
+            "id": "A.11.03",
+            "title": "Workflow Evaluation, Audit Logs & Stop Controls",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.12",
+        "title": "Local LLMs & Private AI Environments",
+        "description": "Evaluar y operar modelos locales con protección de datos.",
+        "topics": [
+          {
+            "id": "A.12.01",
+            "title": "Local Inference & Model Selection",
+            "proposed": true
+          },
+          {
+            "id": "A.12.02",
+            "title": "Isolation, Data Handling & Resource Limits",
+            "proposed": true
+          },
+          {
+            "id": "A.12.03",
+            "title": "Local Evaluation & Reproducibility",
+            "proposed": true
+          }
+        ]
+      },
+      {
+        "id": "A.13",
+        "title": "AI Security, Governance & Human Oversight",
+        "description": "Gobernar el uso de IA en auditorías con control humano.",
+        "topics": [
+          {
+            "id": "A.13.01",
+            "title": "AI Use Policy, Authorization & Data Minimization",
+            "proposed": true
+          },
+          {
+            "id": "A.13.02",
+            "title": "Prompt Injection, Untrusted Inputs & Output Review",
+            "proposed": true
+          },
+          {
+            "id": "A.13.03",
+            "title": "Human Oversight, Auditability & Incident Handling",
+            "proposed": true
+          }
+        ]
+      }
+    ]
   }
 ],
+
  units: {},
  plannedUnits: [
   {
@@ -1434,39 +1750,234 @@ window.ACADEMY = {
     "T.09",
     "P.03",
     "P.04",
-    "P.05"
+    "P.05",
+    "A.04"
   ],
   "M.06.03": [
     "T.02",
     "P.01",
-    "P.02"
+    "P.02",
+    "A.05"
   ],
   "M.06.06": [
     "T.01",
     "T.02",
     "P.01",
     "P.04",
-    "P.05"
+    "P.05",
+    "A.05"
   ],
   "M.08.06": [
     "T.03",
     "T.05",
     "P.06",
     "P.07",
-    "P.08"
+    "P.08",
+    "A.06"
   ],
   "M.09.03": [
     "T.12",
     "P.01",
     "P.02",
-    "P.04"
+    "P.04",
+    "A.07"
   ],
   "M.99.03": [
     "T.06",
     "T.07",
     "P.01",
     "P.02",
+    "P.04",
+    "A.13"
+  ],
+  "A.00.01": [
+    "M.00",
+    "M.99"
+  ],
+  "A.00.02": [
+    "M.00",
+    "M.99"
+  ],
+  "A.00.03": [
+    "M.00",
+    "M.99"
+  ],
+  "A.01.01": [
+    "M.02",
+    "P.05"
+  ],
+  "A.01.02": [
+    "M.02",
+    "P.05"
+  ],
+  "A.01.03": [
+    "M.02",
+    "P.05"
+  ],
+  "A.02.01": [
+    "T.06",
     "P.04"
+  ],
+  "A.02.02": [
+    "T.06",
+    "P.04"
+  ],
+  "A.02.03": [
+    "T.06",
+    "P.04"
+  ],
+  "A.03.01": [
+    "M.01",
+    "M.02"
+  ],
+  "A.03.02": [
+    "M.01",
+    "M.02"
+  ],
+  "A.03.03": [
+    "M.01",
+    "M.02"
+  ],
+  "A.04.01": [
+    "M.03",
+    "T.09"
+  ],
+  "A.04.02": [
+    "M.03",
+    "T.09"
+  ],
+  "A.04.03": [
+    "M.03",
+    "T.09"
+  ],
+  "A.05.01": [
+    "M.05",
+    "M.06",
+    "T.01",
+    "T.02"
+  ],
+  "A.05.02": [
+    "M.05",
+    "M.06",
+    "T.01",
+    "T.02"
+  ],
+  "A.05.03": [
+    "M.05",
+    "M.06",
+    "T.01",
+    "T.02"
+  ],
+  "A.06.01": [
+    "M.08",
+    "M.10"
+  ],
+  "A.06.02": [
+    "M.08",
+    "M.10"
+  ],
+  "A.06.03": [
+    "M.08",
+    "M.10"
+  ],
+  "A.07.01": [
+    "M.02",
+    "M.09",
+    "M.99"
+  ],
+  "A.07.02": [
+    "M.02",
+    "M.09",
+    "M.99"
+  ],
+  "A.07.03": [
+    "M.02",
+    "M.09",
+    "M.99"
+  ],
+  "A.08.01": [
+    "M.00",
+    "M.10"
+  ],
+  "A.08.02": [
+    "M.00",
+    "M.10"
+  ],
+  "A.08.03": [
+    "M.00",
+    "M.10"
+  ],
+  "A.09.01": [
+    "M.11",
+    "M.12",
+    "M.13",
+    "M.99"
+  ],
+  "A.09.02": [
+    "M.11",
+    "M.12",
+    "M.13",
+    "M.99"
+  ],
+  "A.09.03": [
+    "M.11",
+    "M.12",
+    "M.13",
+    "M.99"
+  ],
+  "A.10.01": [
+    "P.01",
+    "P.02",
+    "P.04"
+  ],
+  "A.10.02": [
+    "P.01",
+    "P.02",
+    "P.04"
+  ],
+  "A.10.03": [
+    "P.01",
+    "P.02",
+    "P.04"
+  ],
+  "A.11.01": [
+    "M.02",
+    "M.99",
+    "P.04"
+  ],
+  "A.11.02": [
+    "M.02",
+    "M.99",
+    "P.04"
+  ],
+  "A.11.03": [
+    "M.02",
+    "M.99",
+    "P.04"
+  ],
+  "A.12.01": [
+    "M.02",
+    "P.04"
+  ],
+  "A.12.02": [
+    "M.02",
+    "P.04"
+  ],
+  "A.12.03": [
+    "M.02",
+    "P.04"
+  ],
+  "A.13.01": [
+    "M.02",
+    "M.99"
+  ],
+  "A.13.02": [
+    "M.02",
+    "M.99"
+  ],
+  "A.13.03": [
+    "M.02",
+    "M.99"
   ]
 }
 };

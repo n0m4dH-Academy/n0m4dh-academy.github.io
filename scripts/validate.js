@@ -5,15 +5,15 @@ const root=path.resolve(__dirname,'..'),ctx=vm.createContext({});ctx.window=ctx;
 const run=f=>vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),ctx,{filename:f});
 run('curriculum.js');
 const {areas,units,plannedUnits,related}=ctx.ACADEMY,modules=areas.flatMap(a=>a.modules),topics=modules.flatMap(m=>m.topics);
-assert.equal(areas.length,3);assert.equal(modules.length,42);assert.equal(topics.length,257);
+assert.equal(areas.length,4);assert.equal(modules.length,56);assert.equal(topics.length,299);
 assert.equal(new Set(modules.map(x=>x.id)).size,modules.length);assert.equal(new Set(topics.map(x=>x.id)).size,topics.length);
-for(const a of areas){assert.match(a.id,/^[MTP]$/);for(const m of a.modules){assert.match(m.id,/^[MTP]\.\d{2}$/);assert.equal(m.id[0],a.id);for(const t of m.topics){assert.match(t.id,/^[MTP]\.\d{2}\.\d{2}$/);assert.equal(t.id.slice(0,-3),m.id)}}}
+for(const a of areas){assert.match(a.id,/^[MTPA]$/);for(const m of a.modules){assert.match(m.id,/^[MTPA]\.\d{2}$/);assert.equal(m.id[0],a.id);for(const t of m.topics){assert.match(t.id,/^[MTPA]\.\d{2}\.\d{2}$/);assert.equal(t.id.slice(0,-3),m.id)}}}
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(f=>f.isDirectory()?walk(path.join(d,f.name)):[path.join(d,f.name)]);
 const files=walk(path.join(root,'units')).filter(f=>f.endsWith('.js')).sort();
 for(const f of files){const before=Object.keys(units).length;run(path.relative(root,f));assert.equal(Object.keys(units).length,before+1,'Each file registers exactly one distinct unit');}
-for(const [id,u] of Object.entries(units)){assert.equal(id,u.id);assert.match(id,/^[MTP]\.\d{2}\.\d{2}\.\d{2}$/);assert.equal(u.module,id.slice(0,4));assert.equal(u.topic,id.slice(0,-3));assert.ok(topics.some(t=>t.id===u.topic));assert.ok(u.title&&u.objectives?.length&&u.theory?.length&&u.exercises?.length);const qs=u.exercises.flatMap(g=>g.questions);assert.ok(qs.length);assert.equal(new Set(qs.map(q=>q.id)).size,qs.length);for(const q of qs){assert.ok(['text','select','choice'].includes(q.type));assert.ok(q.answers?.length&&q.hint&&q.explanation);if(q.type!=='text')for(const a of q.answers)assert.ok(q.options.includes(a));}}
+for(const [id,u] of Object.entries(units)){assert.equal(id,u.id);assert.match(id,/^[MTPA]\.\d{2}\.\d{2}\.\d{2}$/);assert.equal(u.module,id.slice(0,4));assert.equal(u.topic,id.slice(0,-3));assert.ok(topics.some(t=>t.id===u.topic));assert.ok(u.title&&u.objectives?.length&&u.theory?.length&&u.exercises?.length);const qs=u.exercises.flatMap(g=>g.questions);assert.ok(qs.length);assert.equal(new Set(qs.map(q=>q.id)).size,qs.length);for(const q of qs){assert.ok(['text','select','choice'].includes(q.type));assert.ok(q.answers?.length&&q.hint&&q.explanation);if(q.type!=='text')for(const a of q.answers)assert.ok(q.options.includes(a));}}
 for(const u of plannedUnits)assert.ok(topics.some(t=>t.id===u.id.slice(0,-3)));
 for(const [id,refs] of Object.entries(related)){assert.ok(topics.some(t=>t.id===id));for(const ref of refs)assert.ok(modules.some(m=>m.id===ref));}
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8');for(const f of files)assert.ok(html.includes('src="'+path.relative(root,f).split(path.sep).join('/')+'"'));
 assert.ok(units['M.06.03.01']);assert.equal(units['M.06.03.01'].exercises.flatMap(g=>g.questions).length,9);
-console.log('PASS: 3 areas, 42 modules, 257 topics, '+files.length+' unit(s); hierarchy, references and exercises valid.');
+console.log('PASS: 4 areas, 56 modules, 299 topics, '+files.length+' unit(s); hierarchy, references and exercises valid.');

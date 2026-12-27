@@ -1,8 +1,8 @@
 # Cybersecurity Auditing — Theory & Practice
 
-Programa curricular · v1.0
+Programa curricular · v1.1
 
-**Estado:** programa curricular aprobado; edición piloto en desarrollo.
+**Estado:** programa curricular aprobado, con cuarta área y 14 módulos validados; los 42 temas nuevos son propuestas iniciales para revisión.
 
 **Base:** metodología de auditoría de ciberseguridad, herramientas y programación, con granularidad extensible y diseño pedagógico accesible.
 
@@ -19,11 +19,12 @@ La metodología determina el recorrido; la necesidad determina la herramienta; e
 | Methodology | Qué hacer y por qué | 15 | 139 |
 | Toolbox | Con qué hacerlo | 15 | 61 |
 | Programming & Scripting | Cómo operar, comprender y automatizar | 12 | 57 |
-| **Total provisional** | | **42** | **257** |
+| AI-Assisted Security Auditing | Cómo integrar IA en los procesos | 14 | 42 (propuestos) |
+| **Total provisional** | | **56** | **299** |
 
 El orden de Methodology sigue el flujo de la auditoría. Evidence Management (M.99) acompaña todas las fases desde el inicio. Toolbox y Programming se ordenan por frecuencia de uso aproximada en auditoría generalista, transversalidad y dependencias de aprendizaje: Bash y PowerShell preceden a Python porque permiten operar en Linux y Windows. El orden no es obligatorio; una auditoría especializada puede precisar otro recorrido. Se accede a los temas instrumentales directamente desde la metodología cuando hagan falta.
 
-No se duplicará sistemáticamente la teoría de cada herramienta: Methodology explica el objetivo, el mecanismo y cómo interpretar el hallazgo en la fase; Toolbox desarrolla el manejo del instrumento; Programming desarrolla capacidades de operación, análisis, comprensión y automatización. Las referencias cruzadas enlazan temas y unidades concretos. Los nuevos temas de Toolbox y Programming son propuestas iniciales de descomposición que podrán revisarse.
+No se duplicará sistemáticamente la teoría de cada herramienta: Methodology explica el objetivo, el mecanismo y cómo interpretar el hallazgo en la fase; Toolbox desarrolla el manejo del instrumento; Programming desarrolla capacidades de operación, análisis, comprensión y automatización. AI-Assisted Security Auditing integra asistencia, validación y automatización supervisada en todas las fases. Las referencias cruzadas enlazan temas y unidades concretos. Los nuevos temas de Toolbox y Programming son propuestas iniciales de descomposición que podrán revisarse.
 
 ## 3. Jerarquía, códigos y granularidad
 
@@ -39,8 +40,9 @@ No se duplicará sistemáticamente la teoría de cada herramienta: Methodology e
 | Methodology | M.MM.TT.UU | M.05.01.03 |
 | Toolbox | T.MM.TT.UU | T.01.02.04 |
 | Programming | P.MM.TT.UU | P.04.01.02 |
+| AI-Assisted Security Auditing | A.MM.TT.UU | A.03.01.01 |
 
-La letra inicial identifica el área curricular (M, T o P) y está separada por un punto. MM identifica el módulo, TT el tema y UU la unidad didáctica. Los tres niveles numéricos usan dos dígitos. Los códigos de padres terminan en su propio nivel, sin añadir segmentos de relleno: M.05, M.05.01, M.05.01.01. Los códigos 01–99 identifican las unidades; 00 se reserva para introducciones cuando proceda. Los códigos de módulos existentes se conservan, incluidos 00 y 99. Los temas pueden subdividirse cuando sea necesario. Los 139 bloques previos de metodología son temas, no unidades cerradas. No se fija el total de unidades por tema ni se exige enumerarlas todas antes de publicar. Los identificadores se reservan y conservan para evitar romper enlaces y progreso; no se renumeran unidades publicadas al incorporar contenido nuevo.
+La letra inicial identifica el área curricular (M, T, P o A) y está separada por un punto. MM identifica el módulo, TT el tema y UU la unidad didáctica. Los tres niveles numéricos usan dos dígitos. Los códigos de padres terminan en su propio nivel, sin añadir segmentos de relleno: M.05, M.05.01, M.05.01.01. Los códigos 01–99 identifican las unidades; 00 se reserva para introducciones cuando proceda. Los códigos de módulos existentes se conservan, incluidos 00 y 99. Los temas pueden subdividirse cuando sea necesario. Los 139 bloques previos de metodología son temas, no unidades cerradas. No se fija el total de unidades por tema ni se exige enumerarlas todas antes de publicar. Los identificadores se reservan y conservan para evitar romper enlaces y progreso; no se renumeran unidades publicadas al incorporar contenido nuevo.
 
 ### Ejemplo de desarrollo del tema M.05.01
 
@@ -55,7 +57,7 @@ La letra inicial identifica el área curricular (M, T o P) y está separada por 
 - M.05.01.09 — Attack Surface Reduction
 - M.05.01.10 — Integrative Practice
 
-Este desglose es un ejemplo ampliable, no un compromiso de diez unidades exactas. La unidad de demostración TCP Flags anteriormente identificada como 06.03 pasa a M.06.03.01; M.06.03 se convierte en el tema padre. El prototipo se adaptará más adelante preservando la unidad existente y, en lo posible, el progreso.
+Este desglose es un ejemplo ampliable, no un compromiso de diez unidades exactas. La unidad de demostración TCP Flags anteriormente identificada como 06.03 pasa a M.06.03.01; M.06.03 se convierte en el tema padre. El prototipo conserva la unidad existente y su identificador de progreso.
 
 ## 4. Modelo didáctico y evaluación
 
@@ -603,7 +605,125 @@ Solo se realizarán pruebas dentro de sistemas propios o expresamente autorizado
 - P.12.04 — Disassembly Reading & Safe Lab Analysis
 
 
-## 8. Referencias cruzadas entre áreas
+## 8. AI-Assisted Security Auditing — Índice de módulos y temas
+
+**14 módulos aprobados. 42 temas iniciales propuestos para revisión.**
+
+AI for Security: utilizar IA para asistir auditorías autorizadas. Security for AI: auditar sistemas de IA, materia especializada de Methodology. El objetivo es cooperación humano–IA, no delegación de responsabilidad ni autonomía sin límites. No se envían datos del cliente a proveedores externos sin autorización expresa; los resultados, fuentes y evidencias se validan de forma independiente. Las herramientas y agentes operan dentro del Scope y RoE, con permisos mínimos, registro de acciones, aprobación humana y condiciones de parada.
+
+### A.00 — AI Fundamentals for Cybersecurity
+
+**Competencia:** Comprender capacidades, límites y riesgos de la IA.
+
+- A.00.01 — AI, Machine Learning & LLM Fundamentals
+- A.00.02 — Capabilities, Limitations & Hallucinations
+- A.00.03 — Human–AI Collaborative Auditing
+
+### A.01 — Prompt Engineering & Context Management
+
+**Competencia:** Estructurar consultas, contexto y resultados reproducibles.
+
+- A.01.01 — Prompt Structure & Task Definition
+- A.01.02 — Context, Grounding & Source Verification
+- A.01.03 — Structured Outputs & Evaluation
+
+### A.02 — AI Models, Tools & Platforms
+
+**Competencia:** Seleccionar modelos e instrumentos según necesidades y restricciones.
+
+- A.02.01 — Model Selection & Evaluation
+- A.02.02 — AI Interfaces, APIs & Tool Integration
+- A.02.03 — Cost, Privacy & Deployment Trade-offs
+
+### A.03 — AI-Assisted Planning, Scope & RoE
+
+**Competencia:** Formalizar alcance y autorización con supervisión humana.
+
+- A.03.01 — Scope & Asset Inventory Assistance
+- A.03.02 — Rules of Engagement & Approval Gates
+- A.03.03 — Audit Planning & Traceability
+
+### A.04 — AI-Assisted Reconnaissance & OSINT
+
+**Competencia:** Organizar fuentes autorizadas y contrastar resultados.
+
+- A.04.01 — Source Evaluation & OSINT Planning
+- A.04.02 — Entity Correlation & Visual Maps
+- A.04.03 — Privacy, Provenance & OSINT Validation
+
+### A.05 — AI-Assisted Enumeration & Attack Surface Analysis
+
+**Competencia:** Interpretar inventarios y visualizar exposición.
+
+- A.05.01 — Interpreting Authorized Inventory & Scan Results
+- A.05.02 — Attack Surface Mapping & Correlation
+- A.05.03 — Coverage, False Positives & Verification
+
+### A.06 — AI-Assisted Vulnerability Analysis
+
+**Competencia:** Contrastar hallazgos, fuentes y evidencias.
+
+- A.06.01 — Vulnerability Data & Source Verification
+- A.06.02 — Finding Triage & Prioritization
+- A.06.03 — False Positives & Evidence Validation
+
+### A.07 — AI-Assisted Pentesting
+
+**Competencia:** Asistir pruebas autorizadas, con límites y validación humana.
+
+- A.07.01 — Test Planning within Authorized Scope
+- A.07.02 — Lab-based Validation & Safe Evidence Collection
+- A.07.03 — Human Review & Stop Conditions
+
+### A.08 — AI-Assisted Threat Modeling & Risk Assessment
+
+**Competencia:** Modelar sistemas, fronteras y riesgos verificables.
+
+- A.08.01 — Architecture, DFDs & Trust Boundaries
+- A.08.02 — Threat Modeling Assistance & Coverage
+- A.08.03 — Risk Analysis & Residual Risk Review
+
+### A.09 — AI-Assisted Reporting & Remediation
+
+**Competencia:** Construir informes verificables y propuestas de remediación.
+
+- A.09.01 — Findings, Evidence & Report Structure
+- A.09.02 — Remediation Recommendations & Review
+- A.09.03 — Retest, Executive Summary & Communication
+
+### A.10 — AI-Assisted Scripting & Automation
+
+**Competencia:** Diseñar y revisar automatizaciones con pruebas y restricciones.
+
+- A.10.01 — Script Design & Code Review
+- A.10.02 — Testing, Input Validation & Error Handling
+- A.10.03 — Controlled Automation & Reproducibility
+
+### A.11 — AI Agents, MCP & Agentic Workflows
+
+**Competencia:** Diseñar agentes y conexiones con permisos mínimos.
+
+- A.11.01 — Agent Architecture & MCP Fundamentals
+- A.11.02 — Tool Permissions, Approval & Sandboxing
+- A.11.03 — Workflow Evaluation, Audit Logs & Stop Controls
+
+### A.12 — Local LLMs & Private AI Environments
+
+**Competencia:** Evaluar y operar modelos locales con protección de datos.
+
+- A.12.01 — Local Inference & Model Selection
+- A.12.02 — Isolation, Data Handling & Resource Limits
+- A.12.03 — Local Evaluation & Reproducibility
+
+### A.13 — AI Security, Governance & Human Oversight
+
+**Competencia:** Gobernar el uso de IA en auditorías con control humano.
+
+- A.13.01 — AI Use Policy, Authorization & Data Minimization
+- A.13.02 — Prompt Injection, Untrusted Inputs & Output Review
+- A.13.03 — Human Oversight, Auditability & Incident Handling
+
+## 9. Referencias cruzadas entre áreas
 
 | Tema de Methodology | Toolbox | Programming |
 |---|---|---|
@@ -614,9 +734,9 @@ Solo se realizarán pruebas dentro de sistemas propios o expresamente autorizado
 | M.09.03 Safe Proof of Concept in Authorized Labs | T.12 Metasploit Framework cuando esté autorizado | P.01 Bash, P.02 PowerShell, P.04 Python según necesidad |
 | M.99.03 Evidence Integrity & Hashing | T.06 Git, T.07 CyberChef | P.01 Bash, P.02 PowerShell, P.04 Python |
 
-La vinculación puede ser requisito previo, consulta de apoyo o aplicación práctica. No obliga a recorrer toda Toolbox o Programming antes de realizar una unidad metodológica.
+La nueva área A se conecta con las fases correspondientes de Methodology y con Toolbox y Programming. La vinculación puede ser requisito previo, consulta de apoyo o aplicación práctica. No obliga a recorrer toda Toolbox o Programming antes de realizar una unidad metodológica.
 
-## 9. Selección contextual de marcos — módulos M.01 y M.02
+## 10. Selección contextual de marcos — módulos M.01 y M.02
 
 Los marcos no se aplican todos a la vez. Se seleccionan y documentan según el alcance contractual, los activos, el objetivo, el sector, la jurisdicción y las restricciones del cliente y sus proveedores. Un marco o estándar no constituye por sí mismo autorización para probar un activo. La legislación y las condiciones contractuales y operativas aplicables se verifican para cada encargo.
 
@@ -653,7 +773,7 @@ Cada fila se vincula a una versión del marco y a un requisito o criterio: refer
 - [NIST SP 800-82](https://csrc.nist.gov/pubs/sp/800/82/r3/final)
 - [CREST](https://www.crest-approved.org/)
 
-## 10. Implementación progresiva
+## 11. Implementación progresiva
 
 1. Validación del programa curricular: completada.
 2. Adaptar el prototipo aprobado al árbol área → módulo → tema → unidad, conservar diseño responsive, plantilla, ejercicios, pistas, corrección y persistencia local. Migrar TCP Flags a M.06.03.01 y sus referencias y progreso local cuando sea posible.

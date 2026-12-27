@@ -1,7 +1,7 @@
 # n0m4dH Academy · Cybersecurity Auditing — Theory & Practice
 
-Edición piloto v0.2. Programa curricular v1.0:
-3 áreas, 42 módulos, 257 temas. Una unidad de demostración:
+Edición piloto v0.3. Programa curricular v1.1:
+4 áreas, 56 módulos, 299 temas (42 nuevos temas propuestos). Una unidad de demostración:
 M.06.03.01 — TCP Flags. Las demás están en preparación.
 
 HTML, CSS y JavaScript nativos. Sin servidor de aplicación, dependencias externas
@@ -9,7 +9,7 @@ ni cuentas.
 
 ## Probar
 1. Descomprimir conservando la estructura. Abrir `index.html` en Firefox, Chrome
-   o Safari. La página inicial muestra las tres áreas; abrir TCP Flags directamente
+   o Safari. La página inicial muestra las cuatro áreas; abrir TCP Flags directamente
    o navegar por Methodology > M.06 > M.06.03 > M.06.03.01.
 2. Explorar el índice lateral, buscar temas, abrir cualquier tema en preparación,
    comprobar las conexiones con otras áreas y realizar los nueve ejercicios.
