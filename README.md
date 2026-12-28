@@ -1,8 +1,10 @@
 # n0m4dH Academy · Cybersecurity Auditing — Theory & Practice
 
 Edición piloto v0.3. Programa curricular v1.1:
-4 áreas, 56 módulos, 299 temas (42 nuevos temas propuestos). Una unidad de demostración:
-M.06.03.01 — TCP Flags. Las demás están en preparación.
+4 áreas, 56 módulos, 299 temas (42 nuevos temas propuestos). Dos unidades disponibles:
+- M.00.01.01 — Cybersecurity Auditing & Pentesting.
+- M.06.03.01 — TCP Flags.
+Las demás están en preparación.
 
 HTML, CSS y JavaScript nativos. Sin servidor de aplicación, dependencias externas
 ni cuentas.
@@ -20,7 +22,8 @@ ni cuentas.
 ## Arquitectura
 - `Curriculum.md`: programa curricular aprobado, fuente de referencia.
 - `curriculum.js`: áreas, módulos, temas, unidades planificadas, referencias cruzadas.
-- `units/M/06/03/01.js`: contenido de una unidad; conserva identificadores de preguntas.
+- `units/M/00/01/01.js`: primera unidad de fundamentos, con teoría estructurada y evaluación.
+- `units/M/06/03/01.js`: unidad de demostración; conserva identificadores de preguntas.
 - `app.js`: motor de navegación, renderizado, ejercicios y progreso local.
 - `style.css`: diseño de libro digital, responsive y temas.
 - `scripts/build.py`: regenera la lista de scripts a partir de los archivos de unidades
@@ -40,7 +43,7 @@ ni cuentas.
    actualizar las cantidades esperadas de la prueba de regresión cuando cambie el currículo.
 
 Preguntas disponibles: text, select y choice. Bloques visuales: flags, sequence,
-responses (y párrafo sin tipo). IDs de preguntas únicos por unidad; corrección al
+responses (y párrafo sin tipo). Las unidades con `layout: 'lesson'` admiten bloques de párrafos, listas, tablas, tarjetas y diagramas conceptuales, referencias y conceptos esenciales. IDs de preguntas únicos por unidad; corrección al
 100 %. La práctica de laboratorio es autorregistro, no certificación profesional.
 El código contiene las soluciones: no es un examen supervisado.
 
