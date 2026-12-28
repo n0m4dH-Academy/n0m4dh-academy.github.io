@@ -2,8 +2,26 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Curso modular de auditoría de ciberseguridad. Teoría, ejercicios y práctica.">
-<title>Cybersecurity Auditing — Theory & Practice</title>
+<meta name="description" content="Curso de auditoría de vulnerabilidades y exposición: teoría y práctica, micro-unidades visuales, ejercicios interactivos y progreso individual.">
+<link rel="canonical" href="https://n0m4dh-academy.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="n0m4dH Academy">
+<meta property="og:title" content="n0m4dH Academy | Auditoría de vulnerabilidades y exposición">
+<meta property="og:description" content="Curso de auditoría de vulnerabilidades y exposición: teoría y práctica, micro-unidades visuales, ejercicios interactivos y progreso individual.">
+<meta property="og:url" content="https://n0m4dh-academy.github.io/">
+<meta property="og:image" content="https://n0m4dh-academy.github.io/assets/social/og-cover.jpg">
+<meta property="og:image:secure_url" content="https://n0m4dh-academy.github.io/assets/social/og-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Emblema de n0m4dH Academy y portada del curso de auditoría de vulnerabilidades y exposición">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="n0m4dH Academy | Auditoría de vulnerabilidades y exposición">
+<meta name="twitter:description" content="Curso de auditoría de vulnerabilidades y exposición: teoría y práctica, micro-unidades visuales, ejercicios interactivos y progreso individual.">
+<meta name="twitter:image" content="https://n0m4dh-academy.github.io/assets/social/og-cover.jpg">
+<meta name="twitter:image:alt" content="Portada del curso de auditoría de vulnerabilidades y exposición de n0m4dH Academy">
+<title>NHA | Curso Auditoría Vuln y Exp</title>
 <link rel="stylesheet" href="style.css?v=52b5608f6b15">
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
 <script defer src="curriculum.js?v=add604164da9"></script><script defer src="units/M/00/01/01.js?v=9a59ead311f4"></script><script defer src="units/M/00/01/02.js?v=3b4b050a715a"></script><script defer src="units/M/00/01/03.js?v=0c85fdbfac98"></script><script defer src="units/M/00/01/04.js?v=bcfd15171493"></script><script defer src="units/M/00/01/05.js?v=76a9dbfb99a2"></script><script defer src="units/M/00/01/06.js?v=c6d8fcd596c1"></script><script defer src="units/M/00/01/07.js?v=e43b332c9d4d"></script><script defer src="units/M/00/01/08.js?v=8cfbb39de6db"></script><script defer src="units/M/00/01/09.js?v=a46c9ac38001"></script><script defer src="units/M/00/01/10.js?v=7cf48a56add2"></script><script defer src="units/M/00/01/11.js?v=36413cfe84d4"></script><script defer src="units/M/06/03/01.js?v=8bf97c784a3d"></script><script defer src="app.js?v=724f89f3e1ec"></script>
