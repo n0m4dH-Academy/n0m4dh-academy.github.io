@@ -21,4 +21,8 @@ assert.equal(micro.length,11);
 const kinds=['p','heading','note','list','table','cards','diagram','details'],modes=['branch','network','boxes','steps','flow','compare','domains','boundary'];
 function checkBlocks(blocks){assert.ok(blocks.length);for(const b of blocks){assert.ok(kinds.includes(b.kind));if(b.kind==='table')for(const row of b.rows)assert.equal(row.length,b.headers.length);if(b.kind==='diagram')assert.ok(modes.includes(b.mode));if(b.kind==='details')checkBlocks(b.blocks);}}
 for(const [i,u] of micro.entries()){assert.equal(u.id,'M.00.01.'+String(i+1).padStart(2,'0'));assert.ok(u.micro);assert.equal(u.objectives.length,1);assert.equal(u.theory.length,1);assert.equal(u.essentials.length,1);const q=u.exercises.flatMap(g=>g.questions);assert.ok(q.length>=2&&q.length<=3);checkBlocks(u.theory[0].blocks);assert.ok(u.references.length);}
+const principles=Object.values(units).filter(u=>u.topic==='M.00.02').sort((a,b)=>a.id.localeCompare(b.id));
+assert.equal(principles.length,12);
+for(const [i,u] of principles.entries()){assert.equal(u.id,'M.00.02.'+String(i+1).padStart(2,'0'));assert.ok(u.micro);assert.equal(u.objectives.length,1);assert.equal(u.theory.length,1);assert.equal(u.essentials.length,1);const q=u.exercises.flatMap(g=>g.questions);assert.ok(q.length>=2&&q.length<=3);checkBlocks(u.theory[0].blocks);assert.ok(u.theory[0].blocks[0].kind==='diagram');assert.ok(u.references.length);}
+assert.equal(principles.flatMap(u=>u.exercises.flatMap(g=>g.questions)).length,25);
 console.log('PASS: 4 areas, 56 modules, 299 topics, '+files.length+' unit(s); hierarchy, references and exercises valid.');

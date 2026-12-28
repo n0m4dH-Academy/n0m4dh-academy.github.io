@@ -1,8 +1,9 @@
 # n0m4dH Academy · Cybersecurity Auditing — Theory & Practice
 
 Edición piloto v0.3. Programa curricular v1.1:
-4 áreas, 56 módulos, 299 temas (42 nuevos temas propuestos). Doce unidades disponibles:
+4 áreas, 56 módulos, 299 temas (42 nuevos temas propuestos). Veinticuatro unidades disponibles:
 - M.00.01.01–M.00.01.11 — Cybersecurity Auditing & Pentesting, dividido en micro-unidades (un objetivo, un mapa conceptual y 2–3 preguntas por unidad).
+- M.00.02.01–M.00.02.12 — Security Principles: CIA, AAA & Defense in Depth, con micro-unidades visuales y un caso integrador.
 - M.06.03.01 — TCP Flags.
 Las demás están en preparación.
 
@@ -23,6 +24,7 @@ ni cuentas.
 - `Curriculum.md`: programa curricular aprobado, fuente de referencia.
 - `curriculum.js`: áreas, módulos, temas, unidades planificadas, referencias cruzadas.
 - `units/M/00/01/01.js` … `11.js`: micro-unidades de fundamentos con diagramas y evaluación.
+- `units/M/00/02/01.js` … `12.js`: principios de seguridad, micro-unidades y evaluación.
 - `units/M/06/03/01.js`: unidad de demostración; conserva identificadores de preguntas.
 - `app.js`: motor de navegación, renderizado, ejercicios y progreso local.
 - `style.css`: diseño de libro digital, responsive y temas.
