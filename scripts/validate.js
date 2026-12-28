@@ -29,4 +29,8 @@ const risks=Object.values(units).filter(u=>u.topic==='M.00.03').sort((a,b)=>a.id
 assert.equal(risks.length,13);
 for(const [i,u] of risks.entries()){assert.equal(u.id,'M.00.03.'+String(i+1).padStart(2,'0'));assert.ok(u.micro);assert.equal(u.objectives.length,1);assert.equal(u.theory.length,1);assert.equal(u.essentials.length,1);const q=u.exercises.flatMap(g=>g.questions);assert.ok(q.length>=2&&q.length<=3);checkBlocks(u.theory[0].blocks);assert.ok(u.theory[0].blocks[0].kind==='diagram');assert.ok(u.references.length);}
 assert.equal(risks.flatMap(u=>u.exercises.flatMap(g=>g.questions)).length,27);
+const os=Object.values(units).filter(u=>u.topic==='M.00.04').sort((a,b)=>a.id.localeCompare(b.id));
+assert.equal(os.length,15);
+for(const [i,u] of os.entries()){assert.equal(u.id,'M.00.04.'+String(i+1).padStart(2,'0'));assert.ok(u.micro);assert.equal(u.objectives.length,1);assert.equal(u.theory.length,1);assert.equal(u.essentials.length,1);const q=u.exercises.flatMap(g=>g.questions);assert.ok(q.length>=2&&q.length<=3);checkBlocks(u.theory[0].blocks);assert.ok(u.theory[0].blocks[0].kind==='diagram');assert.ok(u.references.length);}
+assert.equal(os.flatMap(u=>u.exercises.flatMap(g=>g.questions)).length,31);
 console.log('PASS: 4 areas, 56 modules, 299 topics, '+files.length+' unit(s); hierarchy, references and exercises valid.');
