@@ -16,4 +16,5 @@ for(const u of plannedUnits)assert.ok(topics.some(t=>t.id===u.id.slice(0,-3)));
 for(const [id,refs] of Object.entries(related)){assert.ok(topics.some(t=>t.id===id));for(const ref of refs)assert.ok(modules.some(m=>m.id===ref));}
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8');for(const f of files)assert.ok(html.includes('src="'+path.relative(root,f).split(path.sep).join('/')+'"'));
 assert.ok(units['M.06.03.01']);assert.equal(units['M.06.03.01'].exercises.flatMap(g=>g.questions).length,9);
+const intro=units['M.00.01.01'];assert.ok(intro);assert.equal(intro.topic,'M.00.01');assert.equal(intro.theory.length,8);assert.equal(intro.exercises.flatMap(g=>g.questions).length,5);assert.equal(intro.references.length,2);assert.equal(intro.essentials.length,5);for(const sec of intro.theory){assert.ok(sec.blocks.length);for(const b of sec.blocks){assert.ok(['p','heading','note','list','table','cards','diagram'].includes(b.kind));if(b.kind==='table')for(const row of b.rows)assert.equal(row.length,b.headers.length);}}
 console.log('PASS: 4 areas, 56 modules, 299 topics, '+files.length+' unit(s); hierarchy, references and exercises valid.');
