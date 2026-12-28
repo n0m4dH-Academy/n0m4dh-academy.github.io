@@ -104,3 +104,38 @@
 .lesson-refs a{color:var(--accent-strong);text-decoration:underline;text-underline-offset:3px}
 .lesson-end blockquote{margin:18px 0 0}
 @media(max-width:600px){.lesson-cards,.lesson-cards.three{grid-template-columns:1fr}.lesson-diagram{padding:12px}.lesson-table th,.lesson-table td{padding:8px}.lesson-flow{flex-direction:column}.lesson-flow>span{transform:rotate(90deg)}}
+
+/* Micro-lessons: a visible route, one concept, compact visual structures. */
+.micro-position{max-width:970px;margin:0 auto 12px;padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:13px;color:var(--muted)}
+.micro-position strong{color:var(--accent-strong)}
+.micro-trail{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.micro-trail a{display:grid;place-items:center;min-width:32px;height:32px;border:1px solid var(--line);border-radius:5px;font-weight:700;color:var(--muted)}
+.micro-trail a.current{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.micro-trail a.complete:not(.current){background:var(--soft);border-color:var(--accent);color:var(--accent-strong)}
+.micro-essential{border:1px solid var(--accent);background:var(--soft);padding:16px;border-radius:8px;margin-top:22px}
+.micro-essential strong{color:var(--accent-strong);font-size:13px}
+.micro-essential p{margin:5px 0 0;font-size:16px;font-weight:550}
+.micro-next{max-width:970px;margin:18px auto 0;display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.lesson-details{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0;background:var(--paper)}
+.lesson-details summary{cursor:pointer;color:var(--accent-strong);font-weight:650;font-size:15px}
+.lesson-details .lesson-list{margin-top:12px}
+.lesson-compare{display:grid;grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr);align-items:stretch;gap:8px}
+.compare-mark{align-self:center;text-align:center;color:var(--accent);font-size:22px;font-weight:700}
+.lesson-compare .lesson-card:first-child{border-top:3px solid #397cbd}
+.lesson-compare .lesson-card:last-child{border-top:3px solid #288a80}
+.lesson-domain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.lesson-domain-grid .domain{display:flex;gap:10px;align-items:flex-start}
+.domain-icon{width:30px;height:30px;flex:none;display:grid;place-items:center;background:var(--paper);border:1px solid var(--line);border-radius:6px;color:var(--accent);font-size:19px}
+.lesson-boundary-frame{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px;text-align:center}
+.lesson-boundary-frame>small{font-weight:700;color:var(--accent-strong)}
+.boundary-layer{margin:12px 0 0;padding:12px;border:2px solid #397cbd;border-radius:8px;background:color-mix(in srgb,#397cbd 9%,var(--paper));text-align:center}
+.boundary-layer .boundary-layer{border-color:#288a80;background:color-mix(in srgb,#288a80 10%,var(--paper))}
+.boundary-layer .boundary-layer .boundary-layer{border-color:#b69030;background:color-mix(in srgb,#b69030 10%,var(--paper))}
+.boundary-layer strong,.boundary-layer small{display:block}
+.boundary-layer small{color:var(--muted)}
+.boundary-layer .lesson-node{margin:12px auto 0}
+.lesson-cards.branch{position:relative;padding-top:10px}
+.lesson-cards.branch:before{content:"";position:absolute;top:0;left:25%;right:25%;border-top:1px solid var(--accent)}
+.lesson-cards.branch .lesson-card{position:relative}
+.lesson-cards.branch .lesson-card:nth-child(-n+2):before{content:"";position:absolute;top:-11px;height:10px;left:50%;border-left:1px solid var(--accent)}
+@media(max-width:600px){.lesson-domain-grid,.lesson-compare{grid-template-columns:1fr}.compare-mark{transform:rotate(90deg)}.lesson-cards.branch:before,.lesson-cards.branch .lesson-card:before{display:none}.micro-next .button{width:100%}.boundary-layer{padding:9px}.micro-trail{gap:4px}.micro-trail a{min-width:29px;height:30px}}

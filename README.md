@@ -1,8 +1,8 @@
 # n0m4dH Academy · Cybersecurity Auditing — Theory & Practice
 
 Edición piloto v0.3. Programa curricular v1.1:
-4 áreas, 56 módulos, 299 temas (42 nuevos temas propuestos). Dos unidades disponibles:
-- M.00.01.01 — Cybersecurity Auditing & Pentesting.
+4 áreas, 56 módulos, 299 temas (42 nuevos temas propuestos). Doce unidades disponibles:
+- M.00.01.01–M.00.01.11 — Cybersecurity Auditing & Pentesting, dividido en micro-unidades (un objetivo, un mapa conceptual y 2–3 preguntas por unidad).
 - M.06.03.01 — TCP Flags.
 Las demás están en preparación.
 
@@ -22,7 +22,7 @@ ni cuentas.
 ## Arquitectura
 - `Curriculum.md`: programa curricular aprobado, fuente de referencia.
 - `curriculum.js`: áreas, módulos, temas, unidades planificadas, referencias cruzadas.
-- `units/M/00/01/01.js`: primera unidad de fundamentos, con teoría estructurada y evaluación.
+- `units/M/00/01/01.js` … `11.js`: micro-unidades de fundamentos con diagramas y evaluación.
 - `units/M/06/03/01.js`: unidad de demostración; conserva identificadores de preguntas.
 - `app.js`: motor de navegación, renderizado, ejercicios y progreso local.
 - `style.css`: diseño de libro digital, responsive y temas.
@@ -43,7 +43,7 @@ ni cuentas.
    actualizar las cantidades esperadas de la prueba de regresión cuando cambie el currículo.
 
 Preguntas disponibles: text, select y choice. Bloques visuales: flags, sequence,
-responses (y párrafo sin tipo). Las unidades con `layout: 'lesson'` admiten bloques de párrafos, listas, tablas, tarjetas y diagramas conceptuales, referencias y conceptos esenciales. IDs de preguntas únicos por unidad; corrección al
+responses (y párrafo sin tipo). Las unidades con `layout: 'lesson'` admiten bloques de párrafos, listas, tablas, tarjetas y diagramas conceptuales, referencias y conceptos esenciales. Con `micro: true` se añade la navegación secuencial, progreso por unidad, una idea esencial y referencias desplegables. IDs de preguntas únicos por unidad; corrección al
 100 %. La práctica de laboratorio es autorregistro, no certificación profesional.
 El código contiene las soluciones: no es un examen supervisado.
 
@@ -52,7 +52,7 @@ Utiliza el mismo almacenamiento local `n0m4dh-academy-v1` que el prototipo.
 Si el registro anterior 06.03 está presente en ese mismo origen se migra a
 M.06.03.01. El enlace antiguo #unit/06.03 redirige al código nuevo. Una copia
 HTML con otra ruta, un navegador diferente o GitHub Pages pueden usar otro
-origen y no compartir el progreso. No se sincroniza entre dispositivos.
+origen y no compartir el progreso. No se sincroniza entre dispositivos. Las cinco respuestas de la antigua unidad larga M.00.01.01 se conservan como registro histórico local y se trasladan a sus micro-unidades correspondientes, sin marcarlas como superadas automáticamente.
 
 ## Despliegue
 Preparado para GitHub Pages: rutas relativas y navegación por hash, sin compilación

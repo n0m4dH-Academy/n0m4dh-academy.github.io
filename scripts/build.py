@@ -11,9 +11,9 @@ html=index.read_text(encoding="utf-8")
 files=sorted(p.relative_to(ROOT).as_posix() for p in (ROOT/'units').rglob('*.js'))
 scripts=['curriculum.js',*files,'app.js']
 def asset_url(f):
-    return f+'?v='+hashlib.sha256((ROOT/f).read_bytes()).hexdigest()[:12] if f in ('app.js','style.css') else f
+    return f+'?v='+hashlib.sha256((ROOT/f).read_bytes()).hexdigest()[:12]
 tags=''.join(f'<script defer src="{asset_url(f)}"></script>' for f in scripts)
-html,n=re.subn(r'<script defer src="curriculum\.js"></script>.*?<script defer src="app\.js(?:\?v=[0-9a-f]+)?"></script>',lambda _:tags,html,flags=re.S)
+html,n=re.subn(r'<script defer src="curriculum\.js(?:\?v=[0-9a-f]+)?"></script>.*?<script defer src="app\.js(?:\?v=[0-9a-f]+)?"></script>',lambda _:tags,html,flags=re.S)
 if n!=1: raise SystemExit('Expected one script list in index.html')
 html=re.sub(r'href="style\.css(?:\?v=[0-9a-f]+)?"',lambda _:f'href="{asset_url("style.css")}"',html,count=1)
 index.write_text(html,encoding="utf-8")
